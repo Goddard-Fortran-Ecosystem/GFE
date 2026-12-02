@@ -5,6 +5,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- CI now uses the shared reusable workflows in [ci-workflows](https://github.com/Goddard-Fortran-Ecosystem/ci-workflows) (gfortran 14/15 on Ubuntu 24.04 and macOS 15/26 with OpenMPI, ifx 2025.3 with Intel MPI, LLVM Flang 23, Windows gfortran/ifx). The scheduled run now also covers Windows. Removed the now-unused `tools/ci-install-mpi.sh`.
+
 ## [1.31.0] - 2026-11-13
 
 ### Changed
