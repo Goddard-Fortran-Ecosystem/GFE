@@ -5,7 +5,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed support
+
+- All packages now share one compiler support policy: gfortran 14, 15 and 16 and the 3 most recent yearly ifx releases. gfortran 12 and older and ifort now fail at configure time; gfortran 13 warns. See each package's README "Supported compilers".
+
 ### Changed
+
+- Update gFTL to v1.18.0
+  - Fix v2 Set/Map/OrderedMap copies and AVL erase rotation
+- Update gFTL-shared to v1.13.0
+- Update fArgParse to v1.13.1
+- Update pFUnit to v4.23.0
+  - Libraries are always built static (fixes `BUILD_SHARED_LIBS=ON`)
+- Update yaFyaml to v1.8.0
+  - Workaround for gfortran 16.1 string copy bug
+- Update pFlogger to v1.20.0
+  - Fix Windows ifx build (`-stand:f08`)
 
 - CI now uses the shared reusable workflows in [ci-workflows](https://github.com/Goddard-Fortran-Ecosystem/ci-workflows) (Linux and macOS with OpenMPI, Intel with Intel MPI, Flang and Windows; see that repo for the current matrix). The scheduled run now also covers Windows. Removed the now-unused `tools/ci-install-mpi.sh`.
 
