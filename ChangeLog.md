@@ -5,6 +5,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.32.0] - 2026-12-03
+
 ### Removed support
 
 - All packages now share one compiler support policy: gfortran 14, 15 and 16 and the 3 most recent yearly ifx releases. gfortran 12 and older and ifort now fail at configure time; gfortran 13 warns. See each package's README "Supported compilers".
