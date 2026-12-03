@@ -13,6 +13,10 @@ This repo is intended to be a single fixture for the [Goddard Fortran Ecosystem]
 | yaFyaml     | v1.8.0     |
 | pFlogger    | v1.20.0    |
 
+## Supported compilers
+
+All GFE packages follow one compiler policy; see [COMPILER_SUPPORT.md](COMPILER_SUPPORT.md).
+
 ## Set up
 
 ### Obtaining the Source
