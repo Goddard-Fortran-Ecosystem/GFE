@@ -11,8 +11,9 @@ platform policy, not to a package API, and is made in a minor release.
 | gfortran | 14, 15, 16 (Linux, macOS; Windows with 15) | | 13 (warns at configure) |
 | Intel ifx | 2025.3 (Linux and Windows) | the other releases of the 3 most recent years (2024, 2025, 2026) | older releases |
 | LLVM flang | 23 (Linux and macOS) | | older releases |
+| LFortran | 0.71 (Linux and macOS; `-DSKIP_OPENMP=ON`) | | older releases |
 | NAG | | used internally only, so there is no window | |
-| NVHPC | | | build only in CI (beta) |
+| NVHPC | 26.11ng (Linux) | | |
 
 * *Tested*: a failure is a bug and blocks a release.
 * *Supported*: a failure is a bug we will work on.
