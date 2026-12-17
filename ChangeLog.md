@@ -10,11 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add LFortran compiler support across all GFE packages (`cmake/LFortran.cmake`).
-- Enable LFortran (`0.71.0`, `-DSKIP_OPENMP=ON`) and Nvidia (`nvfortran-ng 26.11ng`) CI in `.github/workflows/main.yml`.
+- Enable LFortran (`0.70.1`, `-DSKIP_OPENMP=ON`) and Nvidia (`nvfortran-ng 26.11ng`) CI in `.github/workflows/main.yml`.
 
 ### Changed
 
-- Update `COMPILER_SUPPORT.md` to list LFortran `0.71` and NVHPC `26.11ng` under `Tested (in CI)`.
+- Update `COMPILER_SUPPORT.md` to list LFortran `0.70.1` and NVHPC `26.11ng` under `Tested (in CI)` (and note LFortran `0.71.0` under `Known-bad`).
 - Update gFTL to v1.19.0 (LFortran support)
 - Update gFTL-shared to v1.14.0 (LFortran support)
 - Update fArgParse to v1.14.0 (LFortran support, remove obsolete gfortran-8.2 workaround)
