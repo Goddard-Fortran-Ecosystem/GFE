@@ -26,5 +26,5 @@ jobs:
       mpi: true
       two-pass: true
       cmake-options: "-DSKIP_OPENMP=ON"
-      # NVHPC has issues with pFlogger
-      nvidia: false
+      nvidia: true
+      lfortran: true

@@ -11,8 +11,9 @@ platform policy, not to a package API, and is made in a minor release.
 | gfortran | 14, 15, 16 (Linux, macOS; Windows with 15) | | 13 (warns at configure) |
 | Intel ifx | 2025.3 (Linux and Windows) | the other releases of the 3 most recent years (2024, 2025, 2026) | older releases |
 | LLVM flang | 23 (Linux and macOS) | | older releases |
+| LFortran | 0.70.1 (Linux and macOS; `-DSKIP_OPENMP=ON`) | | older releases |
 | NAG | | used internally only, so there is no window | |
-| NVHPC | | | build only in CI (beta) |
+| NVHPC | 26.11ng (Linux) | | |
 
 * *Tested*: a failure is a bug and blocks a release.
 * *Supported*: a failure is a bug we will work on.
@@ -56,6 +57,11 @@ turn the check off for every package that refuses it:
   segfaults, and `yafyaml_tests` and `pflogger_tests` also fail.
   Configure does not refuse it.  The Linux CI leg is pinned to ifx 2025.3
   until this is diagnosed.
+* LFortran 0.71.0: regression in `--separate-compilation` causes an ICE
+  on gFTL's `Test_FooPolyPtrSet.F90` (`set_impl.inc`; fixed upstream in
+  [lfortran#20912](https://github.com/lfortran/lfortran/issues/20912)).
+  Configure does not refuse it.  CI is pinned to 0.70.1 until 0.71.1 or
+  0.72.0 is released.
 
 ## NAG
 
