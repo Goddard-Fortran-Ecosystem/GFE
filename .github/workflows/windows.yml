@@ -20,8 +20,9 @@ concurrency:
 
 jobs:
   windows:
-    uses: Goddard-Fortran-Ecosystem/ci-workflows/.github/workflows/windows.yml@main
+    uses: Goddard-Fortran-Ecosystem/ci-workflows/.github/workflows/windows.yml@feature/mathomp4/ifx-2026.3
     with:
+      ci-ref: feature/mathomp4/ifx-2026.3
       submodules: true
       two-pass: true
       cmake-options: "-DSKIP_MPI=YES -DSKIP_OPENMP=ON -DSKIP_ROBUST=YES"
