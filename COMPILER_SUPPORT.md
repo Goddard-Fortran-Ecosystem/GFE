@@ -9,7 +9,7 @@ platform policy, not to a package API, and is made in a minor release.
 | Compiler | Tested (in CI) | Supported (in the window, not in CI) | Best effort |
 |---|---|---|---|
 | gfortran | 14, 15, 16 (Linux, macOS; Windows with 15) | | 13 (warns at configure) |
-| Intel ifx | 2025.3 (Linux and Windows) | the other releases of the 3 most recent years (2024, 2025, 2026) | older releases |
+| Intel ifx | 2026.3 (Linux and Windows) | the other releases of the 3 most recent years (2024, 2025, 2026) | older releases |
 | LLVM flang | 23 (Linux and macOS) | | older releases |
 | LFortran | 0.70.1 (Linux and macOS; `-DSKIP_OPENMP=ON`) | | older releases |
 | NAG | | used internally only, so there is no window | |
@@ -53,10 +53,14 @@ turn the check off for every package that refuses it:
   (`test_array_function_result` fails), so configure fails.
 * gfortran 16.1: at `-O0` it can skip some 32/64-byte string copies
   (fixed in 16.2).  yaFyaml works around it; prefer 16.2 or later.
-* ifx 2026.1: `test_array_section_assignment` in gFTL's v2 copy tests
-  segfaults, and `yafyaml_tests` and `pflogger_tests` also fail.
-  Configure does not refuse it.  The Linux CI leg is pinned to ifx 2025.3
-  until this is diagnosed.
+* ifx 2026.1--2026.3: a compiler bug causes intrinsic copies of derived
+  types that contain a component with defined `assignment(=)` alongside
+  sibling allocatable components to corrupt or shallow-copy those
+  allocatables (`test_array_section_assignment`, `yafyaml_tests`, and
+  `pflogger_tests` fail).  Configure does not refuse it.  `gFTL` v1.19.1
+  works around this by disabling defined `assignment(=) => deep_copy` on
+  v2 `Set`/`Map` under `__INTEL_LLVM_COMPILER`, and CI now tests
+  ifx 2026.3.
 * LFortran 0.71.0: regression in `--separate-compilation` causes an ICE
   on gFTL's `Test_FooPolyPtrSet.F90` (`set_impl.inc`; fixed upstream in
   [lfortran#20912](https://github.com/lfortran/lfortran/issues/20912)).
