@@ -6,10 +6,10 @@ This repo is intended to be a single fixture for the [Goddard Fortran Ecosystem]
 
 | Package     | Version    |
 | :------     | :------    |
-| gFTL        | v1.19.0    |
-| gFTL-shared | v1.14.0    |
-| fArgParse   | v1.14.0    |
-| pFUnit      | v4.24.0    |
+| gFTL        | v1.19.1    |
+| gFTL-shared | v1.14.1    |
+| fArgParse   | v1.14.1    |
+| pFUnit      | v4.24.1    |
 | yaFyaml     | v1.9.0     |
 | pFlogger    | v1.21.0    |
 
