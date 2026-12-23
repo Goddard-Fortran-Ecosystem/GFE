@@ -20,8 +20,9 @@ concurrency:
 
 jobs:
   ci:
-    uses: Goddard-Fortran-Ecosystem/ci-workflows/.github/workflows/build-test.yml@main
+    uses: Goddard-Fortran-Ecosystem/ci-workflows/.github/workflows/build-test.yml@feature/mathomp4/ifx-2026.3
     with:
+      ci-ref: feature/mathomp4/ifx-2026.3
       submodules: true
       mpi: true
       two-pass: true
