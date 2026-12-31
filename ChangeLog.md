@@ -5,6 +5,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.33.2] - 2026-12-31
+
+### Changed
+
+- Update `COMPILER_SUPPORT.md` to document both `ifx 2026.0`--`2026.3` regressions (the defined-assignment copy bug worked around in `gFTL` v1.19.1 and the optimization inliner ICE `#5633` worked around in `gFTL` v1.19.2).
+- Update gFTL to v1.19.2 (workaround for `ifx 2026.0+` inliner ICE in v2 Set/Map/OrderedMap, [gFTL#288](https://github.com/Goddard-Fortran-Ecosystem/gFTL/issues/288))
+- Update gFTL-shared to v1.14.2 (`extern/gFTL` v1.19.2)
+- Update fArgParse to v1.14.2 (`extern/gFTL-shared` v1.14.2)
+- Update pFUnit to v4.24.2 (`extern/fArgParse` v1.14.2)
+
 ## [1.33.1] - 2026-12-23
 
 ### Changed
