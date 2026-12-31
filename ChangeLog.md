@@ -5,6 +5,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.34.0] - 2026-12-31
+
+### Changed
+
+- Update pFUnit to v4.25.0 (expose `MpiContext%clean()` and fix per-test MPI communicator and group leak in `MpiContext%makeSubcontext` / `MpiTestCase%runBare`, [pFUnit#614](https://github.com/Goddard-Fortran-Ecosystem/pFUnit/issues/614))
+
 ## [1.33.2] - 2026-12-31
 
 ### Changed
