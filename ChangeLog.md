@@ -5,6 +5,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.33.1] - 2026-12-23
+
+### Changed
+
+- Update `COMPILER_SUPPORT.md` to move Intel `ifx` CI to `2026.3` and document the `ifx 2026.1`--`2026.3` defined-assignment copy bug and `gFTL` v1.19.1 workaround.
+- Update gFTL to v1.19.1 (workaround for `ifx 2026.3` defined-assignment copy bug in v2 Set/Map)
+- Update gFTL-shared to v1.14.1 (`extern/gFTL` v1.19.1)
+- Update fArgParse to v1.14.1 (`extern/gFTL-shared` v1.14.1)
+- Update pFUnit to v4.24.1 (`extern/fArgParse` v1.14.1)
+
 ## [1.33.0] - 2026-12-16
 
 ### Added
