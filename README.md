@@ -9,7 +9,7 @@ This repo is intended to be a single fixture for the [Goddard Fortran Ecosystem]
 | gFTL        | v1.19.2    |
 | gFTL-shared | v1.14.2    |
 | fArgParse   | v1.14.2    |
-| pFUnit      | v4.24.2    |
+| pFUnit      | v4.25.0    |
 | yaFyaml     | v1.9.0     |
 | pFlogger    | v1.21.0    |
 
